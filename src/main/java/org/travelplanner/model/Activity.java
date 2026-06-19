@@ -3,7 +3,6 @@ package com.travelplanner.model;
 /**
  * Represents a planned activity in the travel itinerary.
  * An activity has a name, a date, a start and end time, and a location.
- *
  */
 public class Activity {
 
