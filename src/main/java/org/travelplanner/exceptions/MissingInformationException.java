@@ -5,7 +5,6 @@ package com.travelplanner.exceptions;
  * Thrown when the user does not provide important details such as
  * means of transport, accommodation, or travel destinations.
  *
- * @author Ruba
  */
 public class MissingInformationException extends Exception {
 
