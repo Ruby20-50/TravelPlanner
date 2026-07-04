@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<?import java.lang.String?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.travelplanner.controller.MainController">
+
+    <!-- Top: Title -->
+    <top>
+        <VBox alignment="CENTER" style="-fx-background-color: #4a4a4a; -fx-padding: 10;">
+            <Label text="Travel Planner" style="-fx-font-size: 18px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <!-- Center: Main Content -->
+    <center>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <!-- Left: Destination List -->
+            <VBox spacing="5" HBox.hgrow="ALWAYS">
+                <ListView fx:id="destinationListView" prefHeight="400" prefWidth="250"/>
+            </VBox>
+
+            <!-- Center: Activity Details -->
+            <VBox spacing="5" HBox.hgrow="ALWAYS">
+                <TextArea fx:id="activityTextArea" prefHeight="400" prefWidth="450" editable="false"/>
+            </VBox>
+
+            <!-- Right: Next Activity -->
+            <VBox spacing="5" prefWidth="250">
+                <Label text="Next Activity:" style="-fx-font-weight: bold;"/>
+                <Label fx:id="nextActivityLabel" text="No activity planned" wrapText="true"/>
+            </VBox>
+        </HBox>
+    </center>
+
+    <!-- Bottom: Input Controls -->
+    <bottom>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Separator/>
+
+            <!-- Input Fields Row -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="destinationField" promptText="Frankfurt am Main" prefWidth="150"/>
+
+                <ComboBox fx:id="transportComboBox" promptText="Transport" prefWidth="120">
+                    <items>
+                        <javafx.collections.FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Car"/>
+                            <String fx:value="Train"/>
+                            <String fx:value="Plane"/>
+                            <String fx:value="Bus"/>
+                        </javafx.collections.FXCollections>
+                    </items>
+                </ComboBox>
+
+                <Button text="Add" onAction="#handleAddDestination" prefWidth="100"/>
+
+                <TextField fx:id="activityField" promptText="Activity" prefWidth="120"/>
+
+                <TextField fx:id="timeField" promptText="Time (HH:mm)" prefWidth="100"/>
+
+                <TextField fx:id="locationField" promptText="Location" prefWidth="100"/>
+
+                <Button text="Add Activity" onAction="#handleAddActivity" prefWidth="100"/>
+            </HBox>
+
+            <!-- Button Row -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="Validate Route" onAction="#handleValidateRoute" prefWidth="120"/>
+                <Button text="Export" onAction="#handleExportJson" prefWidth="120"/>
+                <Button text="Import" onAction="#handleImportJson" prefWidth="120"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>

@@ -1,9 +1,9 @@
-package com.travelplanner.controller;
+package org.travelplanner.controller;
 
-import com.travelplanner.exceptions.MissingInformationException;
-import com.travelplanner.model.Activity;
-import com.travelplanner.model.TravelModel;
-import com.travelplanner.threads.NotificationThread;
+import org.travelplanner.exceptions.MissingInformationException;
+import org.travelplanner.model.Activity;
+import org.travelplanner.model.TravelModel;
+import org.travelplanner.threads.NotificationThread;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;

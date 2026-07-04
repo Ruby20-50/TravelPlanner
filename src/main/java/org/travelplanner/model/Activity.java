@@ -1,4 +1,4 @@
-package com.travelplanner.model;
+package org.travelplanner.model;
 
 /**
  * Represents a planned activity in the travel itinerary.

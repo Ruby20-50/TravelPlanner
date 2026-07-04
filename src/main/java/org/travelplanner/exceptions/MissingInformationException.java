@@ -1,10 +1,9 @@
-package com.travelplanner.exceptions;
+package org.travelplanner.exceptions;
 
 /**
  * Exception class for missing or invalid travel information.
  * Thrown when the user does not provide important details such as
  * means of transport, accommodation, or travel destinations.
- *
  */
 public class MissingInformationException extends Exception {
 
