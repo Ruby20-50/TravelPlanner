@@ -1,7 +1,7 @@
-package com.travelplanner.threads;
+package org.travelplanner.threads;
 
-import com.travelplanner.model.Activity;
-import com.travelplanner.model.TravelModel;
+import org.travelplanner.model.Activity;
+import org.travelplanner.model.TravelModel;
 
 import java.time.Duration;
 import java.time.LocalDateTime;
@@ -98,7 +98,7 @@ public class NotificationThread extends Thread {
             // Calculate difference
             Duration duration = Duration.between(now, activityDateTime);
             long hoursRemaining = duration.toHours();
-            long minutesRemaining = duration.toMinutesPart();
+            long minutesRemaining = duration.toMinutes() % 60;
 
             if (hoursRemaining < 0) {
                 return activity.getStartTime() + "-" + activity.getEndTime() +
