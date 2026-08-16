@@ -58,6 +58,7 @@ src/main/java/org/travelplanner/
 
 src/test/java/org/travelplanner/model/
 └── TravelModelTest.java       # Unit tests for TravelModel
+└── ActivityTest.java          # Unit tests for Activity
 
 src/main/resources/org/travelplanner/
 └── planner-view.fxml          # Main UI layout
